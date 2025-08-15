@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar Contraseña | Luxury</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="./css/olvido_contrasena.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600;700;800&family=Playfair+Display:wght@400;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <!-- Fondo animado -->
+    <div class="animated-background">
+        <div class="floating-particles"></div>
+        <div class="gradient-overlay"></div>
+        <div class="security-pattern"></div>
+    </div>
+
+    <!-- Header minimalista -->
+    <header class="header-minimal">
+        <div class="header-content">
+            <a href="../index.html" class="logo-link">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-crown"></i>
+                </div>
+                <span class="logo-text">Luxury</span>
+            </a>
+            <a href="login.html" class="login-link-header">
+                <i class="fa-solid fa-sign-in-alt"></i>
+                <span>Iniciar Sesión</span>
+            </a>
+        </div>
+    </header>
+
+    <!-- Contenido principal -->
+    <main class="main-container">
+        <!-- Formulario de recuperación -->
+        <div class="form-container">
+            <div class="form-header">
+                <div class="header-icon">
+                    <i class="fa-solid fa-key"></i>
+                </div>
+                <h1>Recuperar Contraseña</h1>
+                <p>Ingresa tu correo electrónico y te enviaremos instrucciones seguras para restablecer tu contraseña</p>
+            </div>
+
+            <form class="recovery-form" id="recoveryForm" novalidate>
+                <!-- Email -->
+                <div class="input-group">
+                    <div class="input-wrapper">
+                        <i class="input-icon fa-solid fa-envelope"></i>
+                        <input type="email" id="email" name="email" required>
+                        <label for="email">Correo Electrónico</label>
+                        <div class="input-line"></div>
+                    </div>
+                    <div class="error-message" id="email-error"></div>
+                </div>
+
+                <!-- Información adicional -->
+                <div class="form-info">
+                    <div class="info-icon">
+                        <i class="fa-solid fa-shield-alt"></i>
+                    </div>
+                    <div class="info-content">
+                        <h3>Proceso Seguro</h3>
+                        <p>Te enviaremos un enlace único y temporal para restablecer tu contraseña de forma segura</p>
+                    </div>
+                </div>
+
+                <!-- Botón de envío -->
+                <button type="submit" class="submit-btn" id="submitBtn">
+                    <div class="btn-content">
+                        <i class="fa-solid fa-paper-plane"></i>
+                        <span class="btn-text">Enviar Instrucciones</span>
+                    </div>
+                    <div class="btn-loading" style="display: none;">
+                        <div class="spinner"></div>
+                        <span>Enviando...</span>
+                    </div>
+                    <div class="btn-success" style="display: none;">
+                        <i class="fa-solid fa-check"></i>
+                        <span>¡Enviado!</span>
+                    </div>
+                </button>
+
+                <div class="form-error" id="form-error"></div>
+            </form>
+
+            <!-- Footer del formulario -->
+            <div class="form-footer">
+                <div class="footer-links">
+                    <a href="login.html" class="login-link">
+                        <i class="fa-solid fa-sign-in-alt"></i>
+                        <span>Iniciar Sesión</span>
+                    </a>
+                    <a href="registrate.html" class="register-link">
+                        <i class="fa-solid fa-user-plus"></i>
+                        <span>Crear Cuenta</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Panel lateral con información -->
+        <div class="info-panel">
+            <div class="panel-content">
+                <div class="panel-header">
+                    <h2>Proceso de Recuperación</h2>
+                    <p>Sigue estos pasos para recuperar tu cuenta</p>
+                </div>
+                
+                <div class="recovery-steps">
+                    <div class="step-item" data-step="1">
+                        <div class="step-icon">
+                            <i class="fa-solid fa-envelope"></i>
+                        </div>
+                        <div class="step-content">
+                            <h3>Paso 1: Ingresa tu Email</h3>
+                            <p>Proporciona el correo electrónico asociado a tu cuenta Luxury</p>
+                        </div>
+                        <div class="step-number">1</div>
+                    </div>
+
+                    <div class="step-item" data-step="2">
+                        <div class="step-icon">
+                            <i class="fa-solid fa-paper-plane"></i>
+                        </div>
+                        <div class="step-content">
+                            <h3>Paso 2: Recibe Instrucciones</h3>
+                            <p>Te enviaremos un enlace seguro y único por correo electrónico</p>
+                        </div>
+                        <div class="step-number">2</div>
+                    </div>
+
+                    <div class="step-item" data-step="3">
+                        <div class="step-icon">
+                            <i class="fa-solid fa-lock"></i>
+                        </div>
+                        <div class="step-content">
+                            <h3>Paso 3: Restablece Contraseña</h3>
+                            <p>Haz clic en el enlace y crea una nueva contraseña segura</p>
+                        </div>
+                        <div class="step-number">3</div>
+                    </div>
+
+                    <div class="step-item" data-step="4">
+                        <div class="step-icon">
+                            <i class="fa-solid fa-check-circle"></i>
+                        </div>
+                        <div class="step-content">
+                            <h3>Paso 4: Accede a tu Cuenta</h3>
+                            <p>Inicia sesión con tu nueva contraseña y disfruta de Luxury</p>
+                        </div>
+                        <div class="step-number">4</div>
+                    </div>
+                </div>
+
+                <div class="security-features">
+                    <h3>Características de Seguridad</h3>
+                    <div class="features-grid">
+                        <div class="feature-item">
+                            <i class="fa-solid fa-clock"></i>
+                            <span>Enlaces temporales</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fa-solid fa-shield-alt"></i>
+                            <span>Encriptación SSL</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fa-solid fa-user-shield"></i>
+                            <span>Verificación de identidad</span>
+                        </div>
+                        <div class="feature-item">
+                            <i class="fa-solid fa-history"></i>
+                            <span>Historial de cambios</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="help-section">
+                    <h3>¿Necesitas Ayuda?</h3>
+                    <p>Nuestro equipo de soporte está disponible 24/7 para ayudarte</p>
+                    <a href="../contactenos.html" class="help-link">
+                        <i class="fa-solid fa-headset"></i>
+                        <span>Contactar Soporte</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- Modal de confirmación -->
+    <div class="modal" id="confirmationModal">
+        <div class="modal-backdrop"></div>
+        <div class="modal-container">
+            <div class="modal-header">
+                <h3><i class="fa-solid fa-envelope-open"></i> Instrucciones Enviadas</h3>
+                <button class="modal-close" id="modalClose">
+                    <i class="fa-solid fa-times"></i>
+                </button>
+            </div>
+            <div class="modal-body">
+                <div class="success-content">
+                    <div class="success-icon">
+                        <i class="fa-solid fa-check-circle"></i>
+                    </div>
+                    <h4>¡Correo Enviado Exitosamente!</h4>
+                    <p>Hemos enviado las instrucciones para restablecer tu contraseña a tu correo electrónico.</p>
+                    
+                    <div class="email-info">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span id="sentEmail"></span>
+                    </div>
+                    
+                    <div class="instructions">
+                        <h5>Próximos pasos:</h5>
+                        <ul>
+                            <li>Revisa tu bandeja de entrada</li>
+                            <li>Haz clic en el enlace de recuperación</li>
+                            <li>Crea una nueva contraseña segura</li>
+                            <li>Inicia sesión con tu nueva contraseña</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="important-note">
+                        <i class="fa-solid fa-exclamation-triangle"></i>
+                        <p><strong>Importante:</strong> El enlace expirará en 1 hora por seguridad</p>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn-close-modal" id="closeModal">
+                    <i class="fa-solid fa-check"></i>
+                    Entendido
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notificaciones -->
+    <div class="notifications-container" id="notificationsContainer"></div>
+
+    <script src="./js/olvido_contrasena.js"></script>
+</body>
+</html>

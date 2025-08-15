@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión | Luxury</title>
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="./css/login.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <a href="../index.html">
+                    <i class="fa-solid fa-crown"></i> Luxury
+                </a>
+            </div>
+            <ul class="nav-links">
+                <li><a href="../index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+                <li><a href="../nosotros.html"><i class="fa-solid fa-users"></i> Nosotros</a></li>
+                <li><a href="../autos.html"><i class="fa-solid fa-car"></i> Autos</a></li>
+                <li><a href="../servicios.html"><i class="fa-solid fa-crown"></i> Servicios</a></li>
+                <li><a href="../contactenos.html"><i class="fa-solid fa-envelope"></i> Contáctenos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="auth-main">
+        <div class="auth-container">
+            <div class="auth-content">
+                <div class="auth-header">
+                    <h1><i class="fa-solid fa-crown"></i> Iniciar Sesión</h1>
+                    <p>Accede a tu cuenta Luxury y disfruta de experiencias exclusivas</p>
+                </div>
+                
+                <form class="auth-form" action="../index.html" method="GET">
+                    <div class="form-group">
+                        <label for="email">
+                            <i class="fa-solid fa-envelope"></i>
+                            Correo Electrónico
+                        </label>
+                        <input type="email" id="email" name="email" placeholder="tu@email.com" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="password">
+                            <i class="fa-solid fa-lock"></i>
+                            Contraseña
+                        </label>
+                        <input type="password" id="password" name="password" placeholder="Tu contraseña" required>
+                    </div>
+                    
+                    <div class="form-options">
+                        <label class="checkbox-container">
+                            <input type="checkbox" name="remember">
+                            <span class="checkmark"></span>
+                            Recordarme
+                        </label>
+                        <a href="olvido_contrasena.html" class="forgot-link">¿Olvidaste tu contraseña?</a>
+                    </div>
+                    
+                    <button type="submit" class="btn-submit">
+                        <i class="fa-solid fa-sign-in-alt"></i>
+                        Iniciar Sesión
+                    </button>
+                </form>
+                
+                <div class="auth-footer">
+                    <p>¿No tienes cuenta? 
+                        <a href="registrate.html" class="register-link">
+                            <i class="fa-solid fa-user-plus"></i>
+                            Regístrate aquí
+                        </a>
+                    </p>
+                </div>
+            </div>
+            
+            <div class="auth-image">
+                <div class="image-overlay">
+                    <h2>Bienvenido de Vuelta</h2>
+                    <p>Tu experiencia de lujo te espera</p>
+                </div>
+            </div>
+        </div>
+    </main>
+    
+    <footer class="auth-footer-page">
+        <p>&copy; 2024 Luxury. Todos los derechos reservados.</p>
+        <a href="../index.html" class="back-home">
+            <i class="fa-solid fa-home"></i>
+            Volver al Inicio
+        </a>
+    </footer>
+</body>
+</html>

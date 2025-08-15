@@ -1,0 +1,757 @@
+/* CSS Súper Cool para la página de Autos - Luxury */
+
+/* Hero Section con efecto de motor */
+.autos-hero {
+    background: linear-gradient(135deg, #000000 0%, #1a1a1a 30%, #000000 70%, #000000 100%);
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    margin-top: 70px;
+}
+
+.autos-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 20% 50%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 40% 80%, rgba(255, 215, 0, 0.1) 0%, transparent 50%);
+    animation: engineGlow 8s ease-in-out infinite alternate;
+}
+
+@keyframes engineGlow {
+    0% { opacity: 0.3; transform: scale(1); }
+    100% { opacity: 0.7; transform: scale(1.1); }
+}
+
+.hero-content {
+    text-align: center;
+    z-index: 2;
+    position: relative;
+    max-width: 800px;
+    padding: 0 2rem;
+}
+
+.hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 4rem;
+    color: #FFD700;
+    margin-bottom: 1rem;
+    text-shadow: 0 0 30px rgba(255, 215, 0, 0.6);
+    animation: titleGlow 3s ease-in-out infinite alternate;
+    position: relative;
+}
+
+.hero-title::after {
+    content: '';
+    position: absolute;
+    bottom: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 100px;
+    height: 3px;
+    background: linear-gradient(90deg, transparent, #FFD700, transparent);
+    animation: titleLine 2s ease-in-out infinite;
+}
+
+@keyframes titleLine {
+    0%, 100% { width: 100px; opacity: 0.5; }
+    50% { width: 200px; opacity: 1; }
+}
+
+@keyframes titleGlow {
+    from { text-shadow: 0 0 30px rgba(255, 215, 0, 0.6); }
+    to { text-shadow: 0 0 50px rgba(255, 215, 0, 0.9), 0 0 70px rgba(255, 215, 0, 0.4); }
+}
+
+.hero-subtitle {
+    font-size: 1.4rem;
+    color: #FFD700;
+    opacity: 0.9;
+    font-weight: 300;
+    letter-spacing: 3px;
+    margin-bottom: 3rem;
+    text-transform: uppercase;
+}
+
+.hero-stats {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.stat {
+    text-align: center;
+    background: rgba(255, 215, 0, 0.1);
+    padding: 1.5rem;
+    border-radius: 15px;
+    border: 1px solid rgba(255, 215, 0, 0.3);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.stat:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 215, 0, 0.2);
+    border-color: #FFD700;
+    box-shadow: 0 15px 30px rgba(255, 215, 0, 0.3);
+}
+
+.stat-number {
+    display: block;
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #FFD700;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+}
+
+.stat-label {
+    font-size: 0.9rem;
+    color: #FFD700;
+    opacity: 0.8;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Contenedor principal */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Sección principal */
+.autos-section {
+    background: #000000;
+    padding: 4rem 0;
+}
+
+.section-header {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.section-header h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 3rem;
+    color: #FFD700;
+    margin-bottom: 1rem;
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.4);
+}
+
+.section-header p {
+    font-size: 1.2rem;
+    color: #FFD700;
+    opacity: 0.8;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+/* Grid de autos */
+.autos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(380px, 1fr));
+    gap: 3rem;
+    margin-bottom: 4rem;
+}
+
+/* Tarjetas de autos */
+.auto-card {
+    background: linear-gradient(145deg, #111111, #000000);
+    border: 2px solid #FFD700;
+    border-radius: 25px;
+    overflow: hidden;
+    transition: all 0.4s ease;
+    position: relative;
+    box-shadow: 0 10px 30px rgba(255, 215, 0, 0.1);
+}
+
+.auto-card:hover {
+    transform: translateY(-15px) scale(1.02);
+    box-shadow: 0 25px 50px rgba(255, 215, 0, 0.3);
+    border-color: #FFA500;
+}
+
+.auto-card.sport {
+    border-color: #FF6B6B;
+}
+
+.auto-card.sport:hover {
+    border-color: #FF4757;
+    box-shadow: 0 25px 50px rgba(255, 107, 107, 0.4);
+}
+
+.auto-card.suv {
+    border-color: #2ED573;
+}
+
+.auto-card.suv:hover {
+    border-color: #1ED760;
+    box-shadow: 0 25px 50px rgba(46, 213, 115, 0.4);
+}
+
+.auto-card.convertible {
+    border-color: #FFA502;
+}
+
+.auto-card.convertible:hover {
+    border-color: #FF9500;
+    box-shadow: 0 25px 50px rgba(255, 165, 2, 0.4);
+}
+
+/* Imagen de la tarjeta */
+.card-image {
+    position: relative;
+    height: 250px;
+    overflow: hidden;
+}
+
+.card-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.auto-card:hover .card-image img {
+    transform: scale(1.1);
+}
+
+/* Overlay de la imagen */
+.card-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0, 0, 0, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.auto-card:hover .card-overlay {
+    opacity: 1;
+}
+
+.overlay-content {
+    text-align: center;
+    color: #FFD700;
+}
+
+.overlay-content i {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    display: block;
+}
+
+.overlay-content span {
+    font-size: 1.1rem;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Badge de categoría */
+.card-badge {
+    position: absolute;
+    top: 20px;
+    right: 20px;
+    background: linear-gradient(145deg, #FFD700, #FFA500);
+    color: #000000;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+}
+
+/* Contenido de la tarjeta */
+.card-content {
+    padding: 2rem;
+}
+
+.card-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.5rem;
+    color: #FFD700;
+    margin-bottom: 1rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.card-content h3 i {
+    color: #FFA500;
+}
+
+.card-content p {
+    color: #FFD700;
+    opacity: 0.8;
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+/* Especificaciones del auto */
+.car-specs {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    margin-bottom: 2rem;
+}
+
+.car-specs span {
+    background: rgba(255, 215, 0, 0.1);
+    color: #FFD700;
+    padding: 0.5rem 1rem;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: 1px solid rgba(255, 215, 0, 0.3);
+    transition: all 0.3s ease;
+}
+
+.car-specs span:hover {
+    background: rgba(255, 215, 0, 0.2);
+    border-color: #FFD700;
+    transform: translateY(-2px);
+}
+
+.car-specs i {
+    color: #FFA500;
+}
+
+/* Botón de reserva */
+.btn-reservar {
+    background: linear-gradient(145deg, #FFD700, #FFA500);
+    color: #000000;
+    border: none;
+    border-radius: 25px;
+    padding: 1rem 2rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 5px 15px rgba(255, 215, 0, 0.3);
+    position: relative;
+}
+
+.btn-reservar:hover {
+    background: linear-gradient(145deg, #FFA500, #FFD700);
+    transform: translateY(-3px);
+    box-shadow: 0 8px 25px rgba(255, 215, 0, 0.5);
+}
+
+/* Sección de características */
+.features-section {
+    text-align: center;
+    margin-top: 4rem;
+    padding: 3rem;
+    background: linear-gradient(145deg, #111111, #000000);
+    border-radius: 25px;
+    border: 2px solid #FFD700;
+}
+
+.features-section h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    color: #FFD700;
+    margin-bottom: 2rem;
+    text-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 2rem;
+}
+
+.feature-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+    padding: 1.5rem;
+    background: rgba(255, 215, 0, 0.05);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 215, 0, 0.2);
+    transition: all 0.3s ease;
+}
+
+.feature-item:hover {
+    background: rgba(255, 215, 0, 0.1);
+    border-color: #FFD700;
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(255, 215, 0, 0.2);
+}
+
+.feature-item i {
+    font-size: 2.5rem;
+    color: #FFD700;
+    text-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+}
+
+.feature-item span {
+    color: #FFD700;
+    font-weight: 600;
+    text-align: center;
+}
+
+/* Efectos especiales */
+.auto-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.1), transparent);
+    transition: left 0.6s ease;
+}
+
+.auto-card:hover::before {
+    left: 100%;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-stats {
+        gap: 1.5rem;
+    }
+    
+    .autos-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .container {
+        padding: 0 1rem;
+    }
+    
+    .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-stats {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .features-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .car-specs {
+        flex-direction: column;
+    }
+}
+
+/* Animaciones adicionales */
+@keyframes pulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.05); }
+}
+
+.auto-card:hover .card-badge {
+    animation: pulse 1s ease-in-out infinite;
+}
+
+/* Efecto de partículas de velocidad */
+.speed-particles {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+.speed-particle {
+    position: absolute;
+    width: 2px;
+    height: 2px;
+    background: #FFD700;
+    border-radius: 50%;
+    animation: speedParticle 3s linear infinite;
+}
+
+@keyframes speedParticle {
+    0% {
+        transform: translateX(-100px) translateY(0);
+        opacity: 0;
+    }
+    10% {
+        opacity: 1;
+    }
+    90% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateX(100vw) translateY(0);
+        opacity: 0;
+    }
+} 
+
+/* Efectos adicionales súper cool */
+
+/* Efecto de neón en las tarjetas */
+.auto-card {
+    position: relative;
+}
+
+.auto-card::after {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, #FFD700, #FFA500, #FFD700, #FFA500);
+    border-radius: 25px;
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.auto-card:hover::after {
+    opacity: 1;
+    animation: neonGlow 2s ease-in-out infinite;
+}
+
+@keyframes neonGlow {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 1; }
+}
+
+/* Efecto de partículas flotantes */
+.autos-hero::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        radial-gradient(circle at 25% 25%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 75% 75%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 50% 10%, rgba(255, 215, 0, 0.1) 0%, transparent 50%);
+    animation: floatParticles 15s ease-in-out infinite;
+}
+
+@keyframes floatParticles {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    33% { transform: translateY(-20px) rotate(120deg); }
+    66% { transform: translateY(20px) rotate(240deg); }
+}
+
+/* Efecto de velocidad en las estadísticas */
+.stat:hover .stat-number {
+    animation: speedCount 0.5s ease-out;
+}
+
+@keyframes speedCount {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.2); }
+    100% { transform: scale(1); }
+}
+
+/* Efecto de luz de faros */
+.card-image::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.2), transparent);
+    transition: left 0.8s ease;
+    z-index: 1;
+}
+
+.auto-card:hover .card-image::before {
+    left: 100%;
+}
+
+/* Efecto de vibración en hover */
+.auto-card:hover {
+    animation: carVibration 0.3s ease-in-out;
+}
+
+@keyframes carVibration {
+    0%, 100% { transform: translateY(-15px) scale(1.02) rotate(0deg); }
+    25% { transform: translateY(-15px) scale(1.02) rotate(0.5deg); }
+    75% { transform: translateY(-15px) scale(1.02) rotate(-0.5deg); }
+}
+
+/* Efecto de humo de escape */
+.btn-reservar::before {
+    content: '';
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 20px;
+    height: 20px;
+    background: radial-gradient(circle, rgba(255, 215, 0, 0.3) 0%, transparent 70%);
+    border-radius: 50%;
+    opacity: 0;
+    transition: all 0.3s ease;
+}
+
+.btn-reservar:hover::before {
+    opacity: 1;
+    animation: exhaustSmoke 2s ease-out infinite;
+}
+
+@keyframes exhaustSmoke {
+    0% { 
+        transform: translateX(-50%) translateY(0) scale(1);
+        opacity: 0.8;
+    }
+    100% { 
+        transform: translateX(-50%) translateY(-30px) scale(2);
+        opacity: 0;
+    }
+}
+
+/* Efecto de radar en las características */
+.feature-item::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 0;
+    height: 0;
+    border: 2px solid transparent;
+    border-radius: 50%;
+    transition: all 0.3s ease;
+}
+
+.feature-item:hover::before {
+    width: 100px;
+    height: 100px;
+    border-color: rgba(255, 215, 0, 0.3);
+    animation: radarScan 2s linear infinite;
+}
+
+@keyframes radarScan {
+    0% { transform: translate(-50%, -50%) scale(0.5); opacity: 1; }
+    100% { transform: translate(-50%, -50%) scale(2); opacity: 0; }
+}
+
+/* Efecto de velocidad en el título */
+.hero-title {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-title::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.3), transparent);
+    animation: titleSpeed 3s ease-in-out infinite;
+}
+
+@keyframes titleSpeed {
+    0% { left: -100%; }
+    50% { left: 100%; }
+    100% { left: 100%; }
+}
+
+/* Efecto de luces de neón en las tarjetas */
+.auto-card.sport .card-badge {
+    box-shadow: 0 0 20px rgba(255, 107, 107, 0.6);
+}
+
+.auto-card.suv .card-badge {
+    box-shadow: 0 0 20px rgba(46, 213, 115, 0.6);
+}
+
+.auto-card.convertible .card-badge {
+    box-shadow: 0 0 20px rgba(255, 165, 2, 0.6);
+}
+
+/* Efecto de aceleración en las imágenes */
+.card-image img {
+    filter: brightness(0.9) contrast(1.1);
+    transition: all 0.4s ease;
+}
+
+.auto-card:hover .card-image img {
+    filter: brightness(1.1) contrast(1.2) saturate(1.1);
+}
+
+/* Efecto de profundidad en las estadísticas */
+.stat {
+    position: relative;
+    overflow: hidden;
+}
+
+.stat::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: linear-gradient(45deg, transparent, rgba(255, 215, 0, 0.1), transparent);
+    transform: translateX(-100%);
+    transition: transform 0.6s ease;
+}
+
+.stat:hover::before {
+    transform: translateX(100%);
+}
+
+/* Efecto de luces de emergencia */
+@keyframes emergencyLights {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.3; }
+}
+
+.auto-card:hover .card-badge {
+    animation: emergencyLights 0.5s ease-in-out infinite;
+}
+
+/* Efecto de velocidad máxima */
+.hero-stats .stat:hover {
+    animation: maxSpeed 0.5s ease-out;
+}
+
+@keyframes maxSpeed {
+    0% { transform: translateY(-10px) scale(1); }
+    50% { transform: translateY(-15px) scale(1.1); }
+    100% { transform: translateY(-10px) scale(1); }
+} 

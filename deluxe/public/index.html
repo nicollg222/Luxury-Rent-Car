@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Luxury - Alquiler de Autos</title>
+    <link rel="stylesheet" href="./css/styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo"><i class="fa-solid fa-crown"></i> Luxury</div>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+                <li><a href="nosotros.html"><i class="fa-solid fa-users"></i> Nosotros</a></li>
+                <li><a href="autos.html"><i class="fa-solid fa-car"></i> Autos</a></li>
+                <li><a href="servicios.html"><i class="fa-solid fa-crown"></i> Servicios</a></li>
+                <li><a href="contactenos.html"><i class="fa-solid fa-envelope"></i> Contáctenos</a></li>
+            </ul>
+            <div class="auth-buttons">
+                <a href="auth/login.html" class="btn-login">
+                    <i class="fa-solid fa-user"></i>
+                    <span>Iniciar Sesión</span>
+                </a>
+                <a href="auth/registrate.html" class="btn-register">
+                    <i class="fa-solid fa-user-plus"></i>
+                    <span>Registrarse</span>
+                </a>
+            </div>
+        </nav>
+        <section class="carousel" id="inicio">
+            <div class="carousel-inner">
+                <div class="carousel-slide active" style="background-position-y: -340px; background-image: url('https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1600&q=80');">
+                    <div class="carousel-caption">
+                        <h1>Luxury</h1>
+                        <p>Conduce tranquilo y confiado con la mejor calidad</p>
+                        <a href="auth/login.html" class="btn-main">
+                            <i class="fa-solid fa-key"></i>
+                            Acceder a tu Cuenta
+                        </a>
+                    </div>
+                </div>
+                <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1511918984145-48de785d4c4e?auto=format&fit=crop&w=1600&q=80');">
+                    <div class="carousel-caption">
+                        <h1>Conduce el Auto de tus Sueños</h1>
+                        <p>Modelos exclusivos, Atención personalizada y Máxima seguridad.</p>
+                        <a href="auth/registrate.html" class="btn-main">
+                            <i class="fa-solid fa-user-plus"></i>
+                            Crear Cuenta Premium
+                        </a>
+                    </div>
+                </div>
+                <div class="carousel-slide" style="background-image: url('https://images.unsplash.com/photo-1461632830798-3adb3034e4c8?auto=format&fit=crop&w=1600&q=80');">
+                    <div class="carousel-caption">
+                        <h1>Elegancia y Potencia</h1>
+                        <p>Experiencias únicas que superan todas las expectativas.</p>
+                        <a href="auth/login.html" class="btn-main">
+                            <i class="fa-solid fa-crown"></i>
+                            Acceso VIP
+                        </a>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-indicators">
+                <span class="indicator active" data-slide="0"></span>
+                <span class="indicator" data-slide="1"></span>
+                <span class="indicator" data-slide="2"></span>
+            </div>
+        </section>
+    </header>
+    <main>
+        <section class="autos" id="autos">
+            <h2><i class="fa-solid fa-car"></i> Nuestros Autos</h2>
+            <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=900&q=80" alt="Autos de lujo" class="section-img">
+            <div class="autos-grid">
+                <div class="auto-card">
+                    <img src="https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=400&q=80" alt="Auto deportivo">
+                    <div class="auto-overlay">
+                        <h3><i class="fa-solid fa-bolt"></i> Deportivo, Clásicos y Comunes</h3>
+                        <p>Calidad y seguridad para quienes buscan emociones fuertes.</p>
+                    </div>
+                </div>
+                <div class="auto-card">
+                    <img src="https://images.unsplash.com/photo-1511918984145-48de785d4c4e?auto=format&fit=crop&w=400&q=80" alt="SUV de lujo">
+                    <div class="auto-overlay">
+                        <h3><i class="fa-solid fa-truck-monster"></i> SUV de Lujo</h3>
+                        <p>Comodidad y espacio sin perder el estilo y la elegancia.</p>
+                    </div>
+                </div>
+                <div class="auto-card">
+                    <img src="./image/images.jPG" alt="Convertible">
+                    <div class="auto-overlay">
+                        <h3><i class="fa-solid fa-wind"></i> Vehículos</h3>
+                        <p>Disfruta del aire libre con la máxima satisfacción.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section class="servicios" id="servicios">
+            <h2><i class="fa-solid fa-crown"></i> Servicios Exclusivos</h2>
+            <img src="https://images.unsplash.com/photo-1519125323398-675f0ddb6308?auto=format&fit=crop&w=900&q=80" alt="Servicios premium" class="section-img">
+            <ul class="servicios-lista">
+                <li><i class="fa-solid fa-location-dot"></i> Entrega segura y rápida</li>
+                <li><i class="fa-solid fa-headset"></i> Asistencia 24/7</li>
+                <li><i class="fa-solid fa-shield"></i> Seguro incluido</li>
+                <li><i class="fa-solid fa-user-tie"></i> Servicio eficaz</li>
+            </ul>
+        </section>
+        <section class="contacto" id="contacto">
+            <h2><i class="fa-solid fa-envelope"></i> Contáctanos</h2>
+            <img src="https://images.unsplash.com/photo-1521737852567-6949f3f9f2b5?auto=format&fit=crop&w=900&q=80" alt="Contacto" class="section-img">
+            <form id="contactForm">
+                <input type="text" name="nombre" placeholder="Nombre" required>
+                <input type="email" name="email" placeholder="Correo electrónico" required>
+                <textarea name="mensaje" placeholder="Tu mensaje" required></textarea>
+                <button type="submit"><i class="fa-solid fa-paper-plane"></i> Enviar</button>
+            </form>
+            <div id="formMessage"></div>
+        </section>
+        
+        <!-- Nueva sección de acceso rápido -->
+        <section class="acceso-rapido" id="acceso">
+            <h2><i class="fa-solid fa-key"></i> Acceso Rápido</h2>
+            <div class="acceso-grid">
+                <div class="acceso-card">
+                    <i class="fa-solid fa-user"></i>
+                    <h3>¿Ya tienes cuenta?</h3>
+                    <p>Accede a tu perfil y gestiona tus reservas</p>
+                    <a href="auth/login.html" class="btn-acceso">
+                        <i class="fa-solid fa-sign-in-alt"></i>
+                        Iniciar Sesión
+                    </a>
+                </div>
+                <div class="acceso-card">
+                    <i class="fa-solid fa-user-plus"></i>
+                    <h3>¿Eres nuevo?</h3>
+                    <p>Únete a Luxury y disfruta de beneficios exclusivos</p>
+                    <a href="auth/registrate.html" class="btn-acceso">
+                        <i class="fa-solid fa-user-plus"></i>
+                        Crear Cuenta
+                    </a>
+                </div>
+                <div class="acceso-card">
+                    <i class="fa-solid fa-question-circle"></i>
+                    <h3>¿Olvidaste tu contraseña?</h3>
+                    <p>Recupera el acceso a tu cuenta de forma segura</p>
+                    <a href="auth/olvido_contrasena.html" class="btn-acceso">
+                        <i class="fa-solid fa-key"></i>
+                        Recuperar Contraseña
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <img src="https://images.unsplash.com/photo-1461632830798-3adb3034e4c8?auto=format&fit=crop&w=200&q=80" alt="Logo Luxury" class="footer-img">
+        <p>&copy; 2024 Luxury. Disfruta de la mejor experiencia con nosotros.</p>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html> 

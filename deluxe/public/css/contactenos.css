@@ -1,0 +1,800 @@
+/* CSS Súper Cool para la página de Contáctanos - Luxury */
+
+/* Hero Section con efecto de comunicación */
+.contacto-hero {
+    background: linear-gradient(135deg, #000000 0%, #1a1a1a 30%, #000000 70%, #000000 100%);
+    min-height: 60vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+    margin-top: 70px;
+}
+
+.contacto-hero::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 20% 50%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 20%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 40% 80%, rgba(255, 215, 0, 0.1) 0%, transparent 50%);
+    animation: communicationGlow 10s ease-in-out infinite alternate;
+}
+
+@keyframes communicationGlow {
+    0% { opacity: 0.2; transform: scale(1) rotate(0deg); }
+    100% { opacity: 0.6; transform: scale(1.2) rotate(5deg); }
+}
+
+.hero-content {
+    text-align: center;
+    z-index: 2;
+    position: relative;
+    max-width: 800px;
+    padding: 0 2rem;
+}
+
+.hero-title {
+    font-family: 'Playfair Display', serif;
+    font-size: 3.5rem;
+    color: #FFD700;
+    margin-bottom: 1rem;
+    text-shadow: 0 0 30px rgba(255, 215, 0, 0.6);
+    animation: titlePulse 3s ease-in-out infinite alternate;
+}
+
+@keyframes titlePulse {
+    from { text-shadow: 0 0 30px rgba(255, 215, 0, 0.6); }
+    to { text-shadow: 0 0 50px rgba(255, 215, 0, 0.9), 0 0 70px rgba(255, 215, 0, 0.4); }
+}
+
+.hero-subtitle {
+    font-size: 1.3rem;
+    color: #FFD700;
+    opacity: 0.9;
+    font-weight: 300;
+    letter-spacing: 2px;
+    margin-bottom: 3rem;
+    text-transform: uppercase;
+}
+
+.hero-icons {
+    display: flex;
+    justify-content: center;
+    gap: 3rem;
+    flex-wrap: wrap;
+}
+
+.hero-icon {
+    text-align: center;
+    background: rgba(255, 215, 0, 0.1);
+    padding: 1.5rem;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 215, 0, 0.3);
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-icon::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.2), transparent);
+    transition: left 0.6s ease;
+}
+
+.hero-icon:hover::before {
+    left: 100%;
+}
+
+.hero-icon:hover {
+    transform: translateY(-10px);
+    background: rgba(255, 215, 0, 0.2);
+    border-color: #FFD700;
+    box-shadow: 0 15px 30px rgba(255, 215, 0, 0.3);
+}
+
+.hero-icon i {
+    font-size: 2.5rem;
+    color: #FFD700;
+    margin-bottom: 1rem;
+    display: block;
+    text-shadow: 0 0 15px rgba(255, 215, 0, 0.5);
+}
+
+.hero-icon span {
+    font-size: 0.9rem;
+    color: #FFD700;
+    opacity: 0.8;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Contenedor principal */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 2rem;
+}
+
+/* Sección principal */
+.contacto-section {
+    background: #000000;
+    padding: 4rem 0;
+}
+
+/* Grid de contacto */
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 4rem;
+    margin-bottom: 4rem;
+}
+
+/* Información de contacto */
+.contact-info h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: #FFD700;
+    margin-bottom: 2rem;
+    text-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+}
+
+.info-cards {
+    display: grid;
+    gap: 1.5rem;
+}
+
+.info-card {
+    background: linear-gradient(145deg, #111111, #000000);
+    border: 2px solid #FFD700;
+    border-radius: 20px;
+    padding: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+    transition: all 0.3s ease;
+    position: relative;
+    overflow: hidden;
+}
+
+.info-card::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 215, 0, 0.1), transparent);
+    transition: left 0.5s ease;
+}
+
+.info-card:hover::before {
+    left: 100%;
+}
+
+.info-card:hover {
+    transform: translateX(10px);
+    box-shadow: 0 15px 30px rgba(255, 215, 0, 0.3);
+    border-color: #FFA500;
+}
+
+.info-card.phone:hover {
+    border-color: #4CAF50;
+    box-shadow: 0 15px 30px rgba(76, 175, 80, 0.3);
+}
+
+.info-card.email:hover {
+    border-color: #2196F3;
+    box-shadow: 0 15px 30px rgba(33, 150, 243, 0.3);
+}
+
+.info-card.location:hover {
+    border-color: #FF9800;
+    box-shadow: 0 15px 30px rgba(255, 152, 0, 0.3);
+}
+
+.info-card.hours:hover {
+    border-color: #9C27B0;
+    box-shadow: 0 15px 30px rgba(156, 39, 176, 0.3);
+}
+
+.card-icon {
+    width: 60px;
+    height: 60px;
+    background: linear-gradient(145deg, #FFD700, #FFA500);
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 5px 15px rgba(255, 215, 0, 0.4);
+    transition: all 0.3s ease;
+}
+
+.info-card:hover .card-icon {
+    transform: scale(1.1) rotate(5deg);
+    box-shadow: 0 8px 20px rgba(255, 215, 0, 0.6);
+}
+
+.card-icon i {
+    font-size: 1.5rem;
+    color: #000000;
+}
+
+.card-content h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 1.2rem;
+    color: #FFD700;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 0 10px rgba(255, 215, 0, 0.3);
+}
+
+.card-content p {
+    color: #FFD700;
+    font-size: 1.1rem;
+    margin-bottom: 0.3rem;
+    font-weight: 600;
+}
+
+.card-content span {
+    color: #FFD700;
+    opacity: 0.7;
+    font-size: 0.9rem;
+    font-style: italic;
+}
+
+/* Formulario de contacto */
+.contact-form-container h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: #FFD700;
+    margin-bottom: 2rem;
+    text-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+}
+
+.contact-form {
+    background: linear-gradient(145deg, #111111, #000000);
+    border: 2px solid #FFD700;
+    border-radius: 25px;
+    padding: 2.5rem;
+    box-shadow: 0 15px 35px rgba(255, 215, 0, 0.1);
+}
+
+.form-group {
+    margin-bottom: 2rem;
+}
+
+.input-wrapper {
+    position: relative;
+    display: flex;
+    align-items: center;
+}
+
+.input-wrapper i {
+    position: absolute;
+    left: 1rem;
+    color: #FFD700;
+    font-size: 1.2rem;
+    z-index: 2;
+    transition: all 0.3s ease;
+}
+
+.input-wrapper input,
+.input-wrapper textarea {
+    width: 100%;
+    padding: 1rem 1rem 1rem 3rem;
+    background: rgba(0, 0, 0, 0.8);
+    border: 2px solid rgba(255, 215, 0, 0.3);
+    border-radius: 15px;
+    color: #FFD700;
+    font-size: 1rem;
+    font-family: 'Montserrat', Arial, sans-serif;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.input-wrapper textarea {
+    min-height: 120px;
+    resize: vertical;
+    padding-top: 1rem;
+}
+
+.input-wrapper input::placeholder,
+.input-wrapper textarea::placeholder {
+    color: rgba(255, 215, 0, 0.6);
+}
+
+.input-wrapper input:focus,
+.input-wrapper textarea:focus {
+    outline: none;
+    border-color: #FFD700;
+    box-shadow: 0 0 20px rgba(255, 215, 0, 0.3);
+    background: rgba(0, 0, 0, 0.9);
+}
+
+.input-wrapper input:focus + i,
+.input-wrapper textarea:focus + i {
+    color: #FFA500;
+    transform: scale(1.1);
+}
+
+.input-line {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background: linear-gradient(90deg, #FFD700, #FFA500);
+    transition: width 0.3s ease;
+}
+
+.input-wrapper input:focus ~ .input-line,
+.input-wrapper textarea:focus ~ .input-line {
+    width: 100%;
+}
+
+/* Botón de envío */
+.btn-enviar {
+    background: linear-gradient(145deg, #FFD700, #FFA500);
+    color: #000000;
+    border: none;
+    border-radius: 25px;
+    padding: 1.2rem 2.5rem;
+    font-size: 1.1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    width: 100%;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    box-shadow: 0 8px 20px rgba(255, 215, 0, 0.3);
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+}
+
+.btn-enviar::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.3), transparent);
+    transition: left 0.6s ease;
+}
+
+.btn-enviar:hover::before {
+    left: 100%;
+}
+
+.btn-enviar:hover {
+    background: linear-gradient(145deg, #FFA500, #FFD700);
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(255, 215, 0, 0.5);
+}
+
+.btn-text {
+    z-index: 2;
+    position: relative;
+}
+
+.btn-icon {
+    z-index: 2;
+    position: relative;
+    animation: sendPulse 2s ease-in-out infinite;
+}
+
+@keyframes sendPulse {
+    0%, 100% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+}
+
+/* Mensaje del formulario */
+.form-message {
+    margin-top: 1.5rem;
+    padding: 1rem;
+    border-radius: 15px;
+    text-align: center;
+    font-weight: 600;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: all 0.3s ease;
+}
+
+.form-message.show {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.form-message.success {
+    background: rgba(76, 175, 80, 0.2);
+    border: 2px solid #4CAF50;
+    color: #4CAF50;
+}
+
+.form-message.error {
+    background: rgba(244, 67, 54, 0.2);
+    border: 2px solid #F44336;
+    color: #F44336;
+}
+
+/* Sección del mapa */
+.map-section {
+    text-align: center;
+    margin-top: 4rem;
+}
+
+.map-section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5rem;
+    color: #FFD700;
+    margin-bottom: 2rem;
+    text-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+}
+
+.map-container {
+    background: linear-gradient(145deg, #111111, #000000);
+    border: 2px solid #FFD700;
+    border-radius: 25px;
+    padding: 3rem;
+    box-shadow: 0 15px 35px rgba(255, 215, 0, 0.1);
+    position: relative;
+    overflow: hidden;
+}
+
+.map-container::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: 
+        radial-gradient(circle at 30% 30%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 70% 70%, rgba(255, 215, 0, 0.1) 0%, transparent 50%);
+    animation: mapGlow 8s ease-in-out infinite alternate;
+}
+
+@keyframes mapGlow {
+    0% { opacity: 0.3; transform: scale(1); }
+    100% { opacity: 0.7; transform: scale(1.1); }
+}
+
+.map-placeholder {
+    position: relative;
+    z-index: 2;
+    color: #FFD700;
+}
+
+.map-placeholder i {
+    font-size: 4rem;
+    margin-bottom: 1rem;
+    display: block;
+    text-shadow: 0 0 20px rgba(255, 215, 0, 0.5);
+    animation: mapIconFloat 3s ease-in-out infinite;
+}
+
+@keyframes mapIconFloat {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+.map-placeholder p {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+    text-shadow: 0 0 15px rgba(255, 215, 0, 0.4);
+}
+
+.map-placeholder span {
+    font-size: 1rem;
+    opacity: 0.8;
+    font-style: italic;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .contact-grid {
+        grid-template-columns: 1fr;
+        gap: 2rem;
+    }
+    
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .hero-icons {
+        gap: 1.5rem;
+    }
+    
+    .container {
+        padding: 0 1rem;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .hero-icons {
+        flex-direction: column;
+        gap: 1rem;
+    }
+    
+    .contact-form {
+        padding: 1.5rem;
+    }
+    
+    .info-card {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* Efectos adicionales súper cool */
+
+/* Efecto de ondas de comunicación */
+.contacto-hero::after {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 200px;
+    height: 200px;
+    border: 2px solid rgba(255, 215, 0, 0.3);
+    border-radius: 50%;
+    animation: communicationWaves 3s ease-out infinite;
+}
+
+@keyframes communicationWaves {
+    0% {
+        width: 0;
+        height: 0;
+        opacity: 1;
+    }
+    100% {
+        width: 400px;
+        height: 400px;
+        opacity: 0;
+    }
+}
+
+/* Efecto de typing en el título */
+.hero-title {
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-title::after {
+    content: '|';
+    position: absolute;
+    right: -10px;
+    color: #FFD700;
+    animation: typingCursor 1s ease-in-out infinite;
+}
+
+@keyframes typingCursor {
+    0%, 50% { opacity: 1; }
+    51%, 100% { opacity: 0; }
+}
+
+/* Efecto de vibración en las tarjetas de info */
+.info-card:hover {
+    animation: infoVibration 0.3s ease-in-out;
+}
+
+@keyframes infoVibration {
+    0%, 100% { transform: translateX(10px) rotate(0deg); }
+    25% { transform: translateX(10px) rotate(0.5deg); }
+    75% { transform: translateX(10px) rotate(-0.5deg); }
+}
+
+/* Efecto de partículas flotantes en el formulario */
+.contact-form::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        radial-gradient(circle at 20% 20%, rgba(255, 215, 0, 0.05) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(255, 215, 0, 0.05) 0%, transparent 50%);
+    animation: formParticles 20s ease-in-out infinite;
+}
+
+@keyframes formParticles {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    33% { transform: translateY(-15px) rotate(120deg); }
+    66% { transform: translateY(15px) rotate(240deg); }
+} 
+
+/* Efecto de neón en las tarjetas de información */
+.info-card {
+    position: relative;
+}
+
+.info-card::after {
+    content: '';
+    position: absolute;
+    top: -2px;
+    left: -2px;
+    right: -2px;
+    bottom: -2px;
+    background: linear-gradient(45deg, #FFD700, #FFA500, #FFD700, #FFA500);
+    border-radius: 20px;
+    z-index: -1;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.info-card:hover::after {
+    opacity: 1;
+    animation: neonPulse 2s ease-in-out infinite;
+}
+
+@keyframes neonPulse {
+    0%, 100% { opacity: 0.3; }
+    50% { opacity: 1; }
+}
+
+/* Efecto de señal de teléfono */
+.info-card.phone:hover .card-icon {
+    animation: phoneRing 0.5s ease-in-out infinite;
+}
+
+@keyframes phoneRing {
+    0%, 100% { transform: scale(1.1) rotate(5deg); }
+    50% { transform: scale(1.2) rotate(-5deg); }
+}
+
+/* Efecto de envío de email */
+.info-card.email:hover .card-icon {
+    animation: emailSend 1s ease-in-out infinite;
+}
+
+@keyframes emailSend {
+    0% { transform: scale(1.1) rotate(5deg) translateY(0); }
+    50% { transform: scale(1.2) rotate(0deg) translateY(-5px); }
+    100% { transform: scale(1.1) rotate(5deg) translateY(0); }
+}
+
+/* Efecto de ubicación pulsante */
+.info-card.location:hover .card-icon {
+    animation: locationPulse 1.5s ease-in-out infinite;
+}
+
+@keyframes locationPulse {
+    0%, 100% { transform: scale(1.1) rotate(5deg); }
+    50% { transform: scale(1.3) rotate(0deg); }
+}
+
+/* Efecto de reloj girando */
+.info-card.hours:hover .card-icon {
+    animation: clockSpin 2s linear infinite;
+}
+
+@keyframes clockSpin {
+    0% { transform: scale(1.1) rotate(5deg); }
+    100% { transform: scale(1.1) rotate(365deg); }
+}
+
+/* Efecto de ondas en los inputs */
+.input-wrapper input:focus,
+.input-wrapper textarea:focus {
+    animation: inputWave 0.6s ease-out;
+}
+
+@keyframes inputWave {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.02); }
+    100% { transform: scale(1); }
+}
+
+/* Efecto de envío exitoso */
+.btn-enviar:active {
+    animation: sendSuccess 0.5s ease-out;
+}
+
+@keyframes sendSuccess {
+    0% { transform: translateY(-5px) scale(1); }
+    50% { transform: translateY(-2px) scale(0.95); }
+    100% { transform: translateY(-5px) scale(1); }
+}
+
+/* Efecto de mensaje flotante */
+.form-message {
+    position: relative;
+}
+
+.form-message::before {
+    content: '';
+    position: absolute;
+    top: -10px;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 0;
+    height: 0;
+    border-left: 10px solid transparent;
+    border-right: 10px solid transparent;
+    border-bottom: 10px solid currentColor;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.form-message.show::before {
+    opacity: 1;
+}
+
+/* Efecto de mapa interactivo */
+.map-placeholder {
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.map-placeholder:hover {
+    transform: scale(1.05);
+}
+
+.map-placeholder:hover i {
+    animation: mapExplore 1s ease-in-out infinite;
+}
+
+@keyframes mapExplore {
+    0%, 100% { transform: translateY(0) rotate(0deg); }
+    50% { transform: translateY(-15px) rotate(10deg); }
+}
+
+/* Efecto de conexión entre elementos */
+.contact-grid::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 2px;
+    height: 0;
+    background: linear-gradient(to bottom, transparent, #FFD700, transparent);
+    transform: translate(-50%, -50%);
+    animation: connectionLine 3s ease-in-out infinite;
+}
+
+@keyframes connectionLine {
+    0%, 100% { height: 0; opacity: 0; }
+    50% { height: 100px; opacity: 1; }
+}
+
+/* Efecto de partículas de comunicación */
+.hero-icons::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background-image: 
+        radial-gradient(circle at 20% 20%, rgba(255, 215, 0, 0.1) 0%, transparent 50%),
+        radial-gradient(circle at 80% 80%, rgba(255, 215, 0, 0.1) 0%, transparent 50%);
+    animation: communicationParticles 15s ease-in-out infinite;
+}
+
+@keyframes communicationParticles {
+    0%, 100% { transform: translateY(0px) rotate(0deg); }
+    33% { transform: translateY(-20px) rotate(120deg); }
+    66% { transform: translateY(20px) rotate(240deg); }
+} 

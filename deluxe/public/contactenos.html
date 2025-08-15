@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contáctenos | Luxury</title>
+    <link rel="stylesheet" href="css/styles.css">
+    <link rel="stylesheet" href="css/contactenos.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo"><i class="fa-solid fa-crown"></i> Luxury</div>
+            <ul class="nav-links">
+                <li><a href="index.html"><i class="fa-solid fa-house"></i> Inicio</a></li>
+                <li><a href="nosotros.html"><i class="fa-solid fa-users"></i> Nosotros</a></li>
+                <li><a href="autos.html"><i class="fa-solid fa-car"></i> Autos</a></li>
+                <li><a href="servicios.html"><i class="fa-solid fa-crown"></i> Servicios</a></li>
+                <li><a href="contactenos.html" class="active"><i class="fa-solid fa-envelope"></i> Contáctenos</a></li>
+            </ul>
+        </nav>
+    </header>
+    
+    <main>
+        <section class="contacto-hero">
+            <div class="hero-content">
+                <h1 class="hero-title"><i class="fa-solid fa-crown"></i> Contáctanos</h1>
+                <p class="hero-subtitle">Estamos aquí para hacer realidad tu experiencia de lujo</p>
+                <div class="hero-icons">
+                    <div class="hero-icon">
+                        <i class="fa-solid fa-phone"></i>
+                        <span>Llamada Directa</span>
+                    </div>
+                    <div class="hero-icon">
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>Email Rápido</span>
+                    </div>
+                    <div class="hero-icon">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Visítanos</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contacto-section">
+            <div class="container">
+                <div class="contact-grid">
+                    <div class="contact-info">
+                        <h2><i class="fa-solid fa-star"></i> Información de Contacto</h2>
+                        <div class="info-cards">
+                            <div class="info-card phone">
+                                <div class="card-icon">
+                                    <i class="fa-solid fa-phone"></i>
+                                </div>
+                                <div class="card-content">
+                                    <h3>Teléfono</h3>
+                                    <p>+57 300 123 4567</p>
+                                    <span>Disponible 24/7</span>
+                                </div>
+                            </div>
+                            
+                            <div class="info-card email">
+                                <div class="card-icon">
+                                    <i class="fa-solid fa-envelope"></i>
+                                </div>
+                                <div class="card-content">
+                                    <h3>Email</h3>
+                                    <p>info@luxuryautos.com</p>
+                                    <span>Respuesta en 2 horas</span>
+                                </div>
+                            </div>
+                            
+                            <div class="info-card location">
+                                <div class="card-icon">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                </div>
+                                <div class="card-content">
+                                    <h3>Dirección</h3>
+                                    <p>Calle 123 #45-67, Ciudad</p>
+                                    <span>Zona Premium</span>
+                                </div>
+                            </div>
+                            
+                            <div class="info-card hours">
+                                <div class="card-icon">
+                                    <i class="fa-solid fa-clock"></i>
+                                </div>
+                                <div class="card-content">
+                                    <h3>Horarios</h3>
+                                    <p>Lun - Dom: 8:00 AM - 10:00 PM</p>
+                                    <span>Siempre a tu servicio</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-form-container">
+                        <h2><i class="fa-solid fa-paper-plane"></i> Envíanos un Mensaje</h2>
+                        <form id="contactForm" class="contact-form">
+                            <div class="form-group">
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-user"></i>
+                                    <input type="text" name="nombre" placeholder="Tu nombre completo" required>
+                                    <div class="input-line"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <input type="email" name="email" placeholder="Tu correo electrónico" required>
+                                    <div class="input-line"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <input type="tel" name="telefono" placeholder="Tu número de teléfono">
+                                    <div class="input-line"></div>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <div class="input-wrapper">
+                                    <i class="fa-solid fa-comment"></i>
+                                    <textarea name="mensaje" placeholder="Cuéntanos cómo podemos ayudarte..." required></textarea>
+                                    <div class="input-line"></div>
+                                </div>
+                            </div>
+                            
+                            <button type="submit" class="btn-enviar">
+                                <span class="btn-text">Enviar Mensaje</span>
+                                <span class="btn-icon"><i class="fa-solid fa-paper-plane"></i></span>
+                            </button>
+            </form>
+                        
+                        <div id="formMessage" class="form-message"></div>
+                    </div>
+                </div>
+                
+                <div class="map-section">
+                    <h2><i class="fa-solid fa-map-marked-alt"></i> Nuestra Ubicación</h2>
+                    <div class="map-container">
+                        <div class="map-placeholder">
+                            <i class="fa-solid fa-map"></i>
+                            <p>Mapa Interactivo</p>
+                            <span>Ubicación Premium en el Corazón de la Ciudad</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+    
+    <footer>
+        <img src="https://images.unsplash.com/photo-1461632830798-3adb3034e4c8?auto=format&fit=crop&w=200&q=80" alt="Logo Luxury" class="footer-img">
+        <p>&copy; 2024 Luxury. Todos los derechos reservados.</p>
+    </footer>
+</body>
+</html> 
